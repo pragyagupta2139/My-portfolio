@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pragya Kumari Gupta - Portfolio</title>
+
+    <!-- Improved UI/UX with Modern Styling -->
+    <style>
+        :root {
+            --primary: #1e90ff;
+            --primary-dark: #0066cc;
+            --bg-light: #f7fbff;
+            --white: #ffffff;
+            --text-dark: #0a0a0a;
+            --text-muted: #555;
+            --shadow: rgba(0,0,0,0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg-light);
+            color: var(--text-dark);
+        }
+
+        /* Navbar */
+        header {
+            width: 100%;
+            padding: 18px 60px;
+            background: var(--white);
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 12px var(--shadow);
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary-dark);
+        }
+
+        .nav-links li {
+            display: inline-block;
+            margin-left: 25px;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+
+        .nav-links a:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-top: 100px;
+            background: linear-gradient(135deg, var(--white), var(--light-blue));
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .hero span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            margin-top: 10px;
+            font-size: 18px;
+            color: var(--text-muted);
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: var(--primary);
+            border: none;
+            color: var(--white);
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px var(--shadow);
+        }
+
+        /* Sections */
+        .section {
+            padding: 120px 60px;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+            font-size: 36px;
+            font-weight: bold;
+        }
+
+        .section p {
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 17px;
+        }
+
+        /* Projects */
+        .project-grid {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px var(--shadow);
+            transition: 0.3s;
+            text-align: left;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-dark);
+        }
+
+        .project-card p {
+            color: var(--text-muted);
+        }
+
+        /* Contact */
+        .contact form {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            max-width: 450px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact input,
+        .contact textarea {
+            margin-bottom: 15px;
+            padding: 14px;
+            border-radius: 8px;
+            border: 2px solid #d0e7ff;
+            outline: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .contact input:focus,
+        .contact textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 8px rgba(30,144,255,0.3);
+        }
+
+        .form-status {
+            margin-top: 10px;
+            font-size: 15px;
+            color: green;
+            font-weight: 600;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header { padding: 15px 25px; }
+            .section { padding: 100px 25px; }
+            .hero h1 { font-size: 38px; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">My Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hello, I'm <span>Pragya Kumari Gupta</span></h1>
+        <p>Web Developer • Designer • Creative Builder</p>
+        <a href="https://pragyaresume.blob.core.windows.net/resumeee/RESUME- Pragya.docx" class="btn" target="_blank">View My Resume</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <ul style="text-align:left; max-width:700px; margin:20px auto; font-size:17px; line-height:1.8; color:var(--text-muted);">
+            <li>I am a Computer Engineering student pursuing my B.Tech degree from Rungta College of Engineering and Technology.</li>
+            <li>I am passionate about building clean, modern, and responsive web interfaces.</li>
+            <li>I enjoy solving problems through code and exploring new technologies.</li>
+            <li>I focus on delivering optimized UI/UX experiences.</li>
+            <li>I love working on creative digital projects and improving user interactions.</li>
+        </ul>
+    </section>
+
+    
+
+    <section id="contact" class="section contact">
+        <h2>Contact Me</h2>
+        <div class="contact-details" style="margin-top:20px; font-size:18px; line-height:1.8;">
+            <p><strong>Phone:</strong> +91 8210416644</p>
+            <p><strong>Email:</strong> pragyakumariguptaofficial@gmail.com</p>
+            <p><strong>LinkedIn:</strong> <a href="#" style="color: var(--primary); text-decoration:none; font-weight:600;">linkedin.com/in/pragyagupta2139</a></p>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            document.querySelector(".form-status").textContent = "Message sent successfully! (Demo only)";
+            this.reset();
+        });
+    </script>
+</body>
+</html>
